@@ -1,0 +1,43 @@
+:root {
+    --insight-gray-50: #f8f9fa;
+    --insight-gray-100: #e9ecef;
+    --insight-gray-200: #dee2e6;
+    --insight-gray-300: #ced4da;
+    --insight-gray-400: #adb5bd;
+    --insight-gray-500: #6c757d;
+    --insight-gray-600: #495057;
+    --insight-gray-700: #343a40;
+    --insight-gray-800: #212529;
+
+    --insight-primary: #0a66c2;
+    --insight-primary-hover: #004182;
+
+    --insight-spacing-xs: 4px;
+    --insight-spacing-sm: 8px;
+    --insight-spacing-md: 12px;
+    --insight-spacing-lg: 16px;
+    --insight-spacing-xl: 24px;
+
+    --insight-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    --insight-font-size-sm: 12px;
+    --insight-font-size-md: 14px;
+    --insight-font-size-lg: 16px;
+
+    --insight-transition-fast: 150ms ease;
+    --insight-transition-normal: 250ms ease;
+}
+
+.insight-ai-root *,
+.insight-ai-root *::before,
+.insight-ai-root *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.insight-ai-root {
+    font-family: var(--insight-font-family);
+    font-size: var(--insight-font-size-md);
+    line-height: 1.5;
+    color: var(--insight-gray-700);
+}

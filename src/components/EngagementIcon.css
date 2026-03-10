@@ -1,0 +1,91 @@
+.engagement-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    padding: 0;
+    border-radius: 4px;
+    transition: background-color var(--insight-transition-fast, 150ms ease),
+        transform var(--insight-transition-fast, 150ms ease);
+}
+
+.engagement-icon-wrapper:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+    transform: scale(1.05);
+}
+
+.engagement-icon-wrapper:active {
+    transform: scale(0.95);
+}
+
+.engagement-icon-wrapper:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(10, 102, 194, 0.3);
+}
+
+.engagement-icon-wrapper:focus-visible {
+    box-shadow: 0 0 0 2px rgba(10, 102, 194, 0.5);
+}
+
+.engagement-icon {
+    width: 20px;
+    height: 20px;
+    display: block;
+    pointer-events: none;
+}
+
+.engagement-icon-wrapper[title]::after {
+    content: attr(title);
+    position: absolute;
+    bottom: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--insight-gray-800, #212529);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity var(--insight-transition-normal, 250ms ease),
+        visibility var(--insight-transition-normal, 250ms ease);
+}
+
+.engagement-icon-wrapper:hover[title]::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+.engagement-icon-wrapper.is-active {
+    background-color: rgba(10, 102, 194, 0.1);
+}
+
+.engagement-icon-wrapper.is-active .engagement-icon {
+    filter: brightness(0) saturate(100%) invert(29%) sepia(98%) saturate(1234%) hue-rotate(193deg) brightness(95%) contrast(101%);
+}
+
+.engagement-icon-wrapper.is-loading {
+    cursor: wait;
+    opacity: 0.6;
+}
+
+.engagement-icon-wrapper.is-loading .engagement-icon {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+}
